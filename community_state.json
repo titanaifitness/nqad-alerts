@@ -1,7 +1,7 @@
 {
   "premarket_last": "2026-11-27",
   "cal": {
-    "fetched": "2026-11-29T21:39:15.302817+00:00",
+    "fetched": "2026-11-29T21:53:56.734118+00:00",
     "events": [
       {
         "title": "Average Hourly Earnings m/m",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "weekly_last": "2026-W47",
+  "weekly_last": "2026-W48",
   "warned": [],
   "payouts_after": "1569304023092437098",
   "news_given": [
