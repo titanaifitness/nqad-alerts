@@ -98,7 +98,8 @@ def check_live(handle: str, state: dict, webhook: str, role_id: str | None, dry:
     state["live"].append(vid)
 
 
-def check_uploads(cid: str, state: dict, webhook: str, dry: bool) -> None:
+def check_uploads(cid: str, state: dict, webhook: str, dry: bool,
+                  live_hook: str = "", role_id: str | None = None) -> None:
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
     root = ET.fromstring(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
     entries = root.findall("a:entry", ns)[:5]
@@ -108,6 +109,30 @@ def check_uploads(cid: str, state: dict, webhook: str, dry: bool) -> None:
             continue
         state["videos"].append(vid)
         if state.get("first_run"):
+            continue
+        # Fallback: a stream also shows up in the feed. If it's live now, send the live alert.
+        try:
+            page = fetch(f"https://www.youtube.com/watch?v={vid}")
+            is_live = '"isLiveNow":true' in page
+        except Exception as ex:
+            log.warning("Watch page check failed for %s: %s", vid, ex)
+            is_live = False
+        if is_live and live_hook:
+            if vid not in state["live"]:
+                title = e.findtext("a:title", default="NQ After Dark is LIVE", namespaces=ns)
+                url = f"https://www.youtube.com/watch?v={vid}"
+                ping = f"<@&{role_id}> " if role_id else ""
+                embed = {"title": f"🔴 {title}", "url": url, "color": COLOR,
+                         "description": "NQ futures live: order flow, London + NY session.\nCome trade with us 👇",
+                         "image": {"url": f"https://i.ytimg.com/vi/{vid}/maxresdefault_live.jpg"},
+                         "footer": {"text": "NQ After Dark · not financial advice"}}
+                if dry:
+                    log.info("[dry] would post live (feed) %s", url)
+                else:
+                    post(live_hook, f"🔴 **We're LIVE!** {ping}\n{url}", embed, role_id)
+                state["live"].append(vid)
+            continue
+        if not webhook:
             continue
         title = e.findtext("a:title", default="New video", namespaces=ns)
         url = f"https://www.youtube.com/watch?v={vid}"
@@ -148,7 +173,7 @@ def main() -> int:
         log.error("Live check failed: %s", ex)
         errors += 1
     try:
-        check_uploads(channel_id(a.handle), state, video_hook, a.dry_run)
+        check_uploads(channel_id(a.handle), state, "", a.dry_run, live_hook, role_id)
     except Exception as ex:
         log.error("Upload check failed: %s", ex)
         errors += 1
