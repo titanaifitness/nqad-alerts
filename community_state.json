@@ -1,7 +1,7 @@
 {
   "premarket_last": "2026-12-02",
   "cal": {
-    "fetched": "2026-12-02T17:55:23.652730+00:00",
+    "fetched": "2026-12-03T02:54:57.474414+00:00",
     "events": [
       {
         "title": "Average Hourly Earnings m/m",
@@ -35,7 +35,7 @@
     "709620004328570901",
     "762093611365302342"
   ],
-  "cal_last": "2026-12-01",
+  "cal_last": "2026-12-02",
   "stats_last": "2026-W49",
   "stats_members": 11,
   "pending": {},
