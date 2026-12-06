@@ -1,25 +1,55 @@
 {
   "premarket_last": "2026-12-04",
   "cal": {
-    "fetched": "2026-12-06T00:38:44.225743+00:00",
+    "fetched": "2026-12-06T08:15:24.992410+00:00",
     "events": [
       {
-        "title": "Average Hourly Earnings m/m",
-        "date": "2026-12-04T08:30:00-05:00",
-        "forecast": "0.3%",
+        "title": "Federal Funds Rate",
+        "date": "2026-12-09T14:00:00-05:00",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "FOMC Economic Projections",
+        "date": "2026-12-09T14:00:00-05:00",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Statement",
+        "date": "2026-12-09T14:00:00-05:00",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Press Conference",
+        "date": "2026-12-09T14:30:00-05:00",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Core CPI m/m",
+        "date": "2026-12-10T08:30:00-05:00",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "date": "2026-12-10T08:30:00-05:00",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "date": "2026-12-10T08:30:00-05:00",
+        "forecast": "-0.1%",
         "previous": "0.4%"
       },
       {
-        "title": "Non-Farm Employment Change",
-        "date": "2026-12-04T08:30:00-05:00",
-        "forecast": "92K",
-        "previous": "165K"
-      },
-      {
-        "title": "Unemployment Rate",
-        "date": "2026-12-04T08:30:00-05:00",
-        "forecast": "4.1%",
-        "previous": "4.1%"
+        "title": "CPI y/y",
+        "date": "2026-12-10T08:30:00-05:00",
+        "forecast": "3.7%",
+        "previous": "3.7%"
       }
     ]
   },
