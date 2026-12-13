@@ -1,55 +1,31 @@
 {
   "premarket_last": "2026-12-11",
   "cal": {
-    "fetched": "2026-12-12T20:08:42.080198+00:00",
+    "fetched": "2026-12-13T08:36:41.516639+00:00",
     "events": [
       {
-        "title": "Federal Funds Rate",
-        "date": "2026-12-09T14:00:00-05:00",
-        "forecast": "4.25%",
-        "previous": "4.00%"
-      },
-      {
-        "title": "FOMC Economic Projections",
-        "date": "2026-12-09T14:00:00-05:00",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "FOMC Statement",
-        "date": "2026-12-09T14:00:00-05:00",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "FOMC Press Conference",
-        "date": "2026-12-09T14:30:00-05:00",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Core CPI m/m",
-        "date": "2026-12-10T08:30:00-05:00",
+        "title": "Core PPI m/m",
+        "date": "2026-12-15T08:30:00-05:00",
         "forecast": "0.2%",
         "previous": "0.3%"
       },
       {
-        "title": "Core CPI y/y",
-        "date": "2026-12-10T08:30:00-05:00",
-        "forecast": "2.9%",
-        "previous": "2.6%"
+        "title": "PPI m/m",
+        "date": "2026-12-15T08:30:00-05:00",
+        "forecast": "-0.2%",
+        "previous": "0.3%"
       },
       {
-        "title": "CPI m/m",
-        "date": "2026-12-10T08:30:00-05:00",
+        "title": "Core Retail Sales m/m",
+        "date": "2026-12-16T08:30:00-05:00",
         "forecast": "-0.1%",
-        "previous": "0.4%"
+        "previous": "0.6%"
       },
       {
-        "title": "CPI y/y",
-        "date": "2026-12-10T08:30:00-05:00",
-        "forecast": "3.7%",
-        "previous": "3.7%"
+        "title": "Retail Sales m/m",
+        "date": "2026-12-16T08:30:00-05:00",
+        "forecast": "0.0%",
+        "previous": "0.2%"
       }
     ]
   },
