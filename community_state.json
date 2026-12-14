@@ -1,7 +1,7 @@
 {
   "premarket_last": "2026-12-11",
   "cal": {
-    "fetched": "2026-12-14T00:09:20.409555+00:00",
+    "fetched": "2026-12-14T05:16:25.835020+00:00",
     "events": [
       {
         "title": "Core PPI m/m",
@@ -29,7 +29,7 @@
       }
     ]
   },
-  "weekly_last": "2026-W49",
+  "weekly_last": "2026-W51",
   "warned": [],
   "payouts_after": "1569304023092437098",
   "news_given": [
