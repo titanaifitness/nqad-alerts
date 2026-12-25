@@ -1,7 +1,7 @@
 {
   "premarket_last": "2026-12-24",
   "cal": {
-    "fetched": "2026-12-25T09:24:58.229125+00:00",
+    "fetched": "2026-12-25T10:57:18.215448+00:00",
     "events": [
       {
         "title": "Core PCE Price Index m/m",
@@ -30,7 +30,7 @@
     "709620004328570901",
     "762093611365302342"
   ],
-  "cal_last": "2026-12-24",
+  "cal_last": "2026-12-25",
   "stats_last": "2026-W52",
   "stats_members": 13,
   "pending": {},
