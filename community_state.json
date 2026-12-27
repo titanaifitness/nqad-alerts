@@ -1,19 +1,13 @@
 {
   "premarket_last": "2026-12-25",
   "cal": {
-    "fetched": "2026-12-27T02:28:29.629323+00:00",
+    "fetched": "2026-12-27T09:21:49.557722+00:00",
     "events": [
       {
-        "title": "Core PCE Price Index m/m",
-        "date": "2026-12-23T08:30:00-05:00",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Final GDP q/q",
-        "date": "2026-12-23T08:30:00-05:00",
-        "forecast": "4.3%",
-        "previous": "4.3%"
+        "title": "FOMC Meeting Minutes",
+        "date": "2026-12-30T14:00:00-05:00",
+        "forecast": "",
+        "previous": ""
       }
     ]
   },
