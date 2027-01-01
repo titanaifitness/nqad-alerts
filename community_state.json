@@ -1,7 +1,7 @@
 {
   "premarket_last": "2026-12-29",
   "cal": {
-    "fetched": "2027-01-01T09:37:08.838521+00:00",
+    "fetched": "2027-01-01T11:39:00.197193+00:00",
     "events": [
       {
         "title": "FOMC Meeting Minutes",
@@ -24,7 +24,7 @@
     "709620004328570901",
     "762093611365302342"
   ],
-  "cal_last": "2026-12-31",
+  "cal_last": "2027-01-01",
   "stats_last": "2026-W53",
   "stats_members": 12,
   "pending": {},
